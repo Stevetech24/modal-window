@@ -1,0 +1,71 @@
+* {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  box-sizing: border-box;
+}
+html {
+  font-size: 62.5%;
+}
+body {
+  background-color: green;
+  position: relative;
+}
+.head {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 160px;
+  padding-top: 30px;
+}
+.head p {
+  color: brown;
+  background-color: white;
+  padding: 10px 20px;
+  border-radius: 100px;
+  font-weight: bold;
+  font-size: 2rem;
+}
+.head p:hover {
+  cursor: pointer;
+}
+.close-modal {
+  font-size: 4rem;
+  background-color: transparent;
+}
+.close-modal:hover {
+  cursor: pointer;
+}
+.close-modal-box {
+  display: flex;
+  justify-content: end;
+}
+.modal {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 50%;
+  /* margin: 0 auto; */
+  position: absolute;
+  top: 120%;
+  left: 25%;
+  z-index: 10;
+}
+.modal h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+.modal p {
+  font-size: 1.8rem;
+}
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100vh;
+  width: 100%;
+  background-color: #000000b3;
+}
+.hidden {
+  display: none;
+}
